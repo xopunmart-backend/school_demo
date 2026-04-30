@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a; /* Blue 900 */
+  --color-primary-light: #2563eb; /* Blue 600 */
+  --color-primary-dark: #1e40af; /* Blue 800 */
+  --color-secondary: #f3f4f6; /* Gray 100 */
+  --color-accent: #f59e0b; /* Amber 500 */
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-gray-50 text-gray-800 antialiased selection:bg-primary-light selection:text-white;
+  }
+}
+
+@layer utilities {
+  .glassmorphism {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+}
